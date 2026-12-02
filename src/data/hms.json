@@ -1,0 +1,1535 @@
+{
+ "dashboard": {
+  "user": {
+   "name": "Dr. Amelia Hart",
+   "initials": "AH",
+   "role": "Administrator",
+   "first": "Amelia"
+  },
+  "date": "Tuesday 24 November 2026",
+  "kpis": [
+   {
+    "label": "Total patients",
+    "value": "12,486",
+    "delta": "▲ 4.2% this month",
+    "tone": "success",
+    "icon": "users",
+    "bg": "tealsoft"
+   },
+   {
+    "label": "Total doctors",
+    "value": "248",
+    "delta": "▲ 6 new this month",
+    "tone": "success",
+    "icon": "doctor",
+    "bg": "infosoft"
+   },
+   {
+    "label": "Available beds",
+    "value": "118",
+    "delta": "25.7% of capacity",
+    "tone": "success",
+    "icon": "bed",
+    "bg": "successsoft"
+   },
+   {
+    "label": "Occupied beds",
+    "value": "312",
+    "delta": "67.8% of capacity",
+    "tone": "danger",
+    "icon": "bed",
+    "bg": "warningsoft"
+   },
+   {
+    "label": "Today's appointments",
+    "value": "186",
+    "delta": "▲ 12 vs yesterday",
+    "tone": "success",
+    "icon": "calendar",
+    "bg": "neutralsoft"
+   },
+   {
+    "label": "Revenue (MTD)",
+    "value": "£4.82M",
+    "delta": "▲ 8.1% vs Oct",
+    "tone": "success",
+    "icon": "cash",
+    "bg": "tealsoft"
+   }
+  ],
+  "months": [
+   "Dec",
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov"
+  ],
+  "admissions": [
+   350,
+   388,
+   410,
+   427,
+   416,
+   457,
+   479,
+   468,
+   492,
+   520,
+   509,
+   548
+  ],
+  "discharges": [
+   328,
+   364,
+   383,
+   397,
+   388,
+   432,
+   454,
+   446,
+   473,
+   498,
+   490,
+   531
+  ],
+  "beds": {
+   "occupied": 312,
+   "available": 118,
+   "reserved": 30,
+   "total": 460,
+   "wards": 14
+  },
+  "departments": [
+   [
+    "Paediatrics",
+    94,
+    "1,102"
+   ],
+   [
+    "Cardiology",
+    92,
+    "1,284"
+   ],
+   [
+    "Maternity",
+    90,
+    "968"
+   ],
+   [
+    "Orthopaedics",
+    88,
+    "1,051"
+   ],
+   [
+    "Neurology",
+    85,
+    "742"
+   ],
+   [
+    "Oncology",
+    81,
+    "615"
+   ]
+  ],
+  "emergency": {
+   "critical": 4,
+   "urgent": 11,
+   "stable": 19,
+   "capacity": 82,
+   "triage": "6 min",
+   "ambulances": 3,
+   "admitted": 27
+  },
+  "registrations": [
+   [
+    "PT-100482",
+    "Olivia Bennett",
+    "Cardiology",
+    "24 Nov",
+    "Admitted",
+    "info"
+   ],
+   [
+    "PT-100481",
+    "Mohammed Rahman",
+    "Orthopaedics",
+    "24 Nov",
+    "Under Treatment",
+    "warning"
+   ],
+   [
+    "PT-100480",
+    "Priya Nair",
+    "Maternity",
+    "23 Nov",
+    "Admitted",
+    "info"
+   ],
+   [
+    "PT-100479",
+    "Thomas Clarke",
+    "Neurology",
+    "23 Nov",
+    "Discharged",
+    "success"
+   ],
+   [
+    "PT-100478",
+    "Chloe Williams",
+    "Paediatrics",
+    "22 Nov",
+    "Under Treatment",
+    "warning"
+   ]
+  ],
+  "appointments": [
+   [
+    "09:30",
+    "Olivia Bennett",
+    "Dr. Raj Patel · Cardiology"
+   ],
+   [
+    "10:15",
+    "Sam Okafor",
+    "Dr. Emily Stone · Neurology"
+   ],
+   [
+    "11:00",
+    "Amira Khan",
+    "Dr. Hannah Moore · Maternity"
+   ],
+   [
+    "11:45",
+    "Lucas Evans",
+    "Dr. Daniel Reyes · Orthopaedics"
+   ],
+   [
+    "13:30",
+    "Grace Taylor",
+    "Dr. Sofia Marin · Paediatrics"
+   ]
+  ],
+  "alerts": [
+   {
+    "icon": "alert",
+    "bg": "dangersoft",
+    "title": "Oxygen supply low – Ward B",
+    "text": "Reserve at 18%. Facilities team notified.",
+    "time": "12 min ago"
+   },
+   {
+    "icon": "clock",
+    "bg": "warningsoft",
+    "title": "A&E nearing capacity",
+    "text": "82% occupied. Consider diverting non-critical cases.",
+    "time": "28 min ago"
+   },
+   {
+    "icon": "flask",
+    "bg": "infosoft",
+    "title": "12 lab results awaiting review",
+    "text": "Haematology and biochemistry panels are ready.",
+    "time": "1 h ago"
+   }
+  ]
+ },
+ "modules": {
+  "patients": {
+   "title": "Patients",
+   "subtitle": "Registered patients and admission status",
+   "action": "+ New patient",
+   "kpis": [
+    {
+     "label": "Total patients",
+     "value": "12,486",
+     "bg": "tealsoft",
+     "icon": "users"
+    },
+    {
+     "label": "Admitted",
+     "value": "312",
+     "bg": "infosoft",
+     "icon": "bed"
+    },
+    {
+     "label": "Discharged today",
+     "value": "47",
+     "bg": "successsoft",
+     "icon": "users"
+    },
+    {
+     "label": "Under treatment",
+     "value": "204",
+     "bg": "warningsoft",
+     "icon": "users"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Patient ID",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Patient",
+     "type": "person"
+    },
+    {
+     "key": "department",
+     "label": "Department",
+     "type": "text"
+    },
+    {
+     "key": "admitted",
+     "label": "Admitted",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "PT-100482",
+     "name": "Olivia Bennett",
+     "department": "Cardiology",
+     "admitted": "24 Nov",
+     "status": {
+      "t": "Admitted",
+      "tone": "info"
+     }
+    },
+    {
+     "id": "PT-100481",
+     "name": "Mohammed Rahman",
+     "department": "Orthopaedics",
+     "admitted": "24 Nov",
+     "status": {
+      "t": "Under Treatment",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "PT-100480",
+     "name": "Priya Nair",
+     "department": "Maternity",
+     "admitted": "23 Nov",
+     "status": {
+      "t": "Admitted",
+      "tone": "info"
+     }
+    },
+    {
+     "id": "PT-100479",
+     "name": "Thomas Clarke",
+     "department": "Neurology",
+     "admitted": "23 Nov",
+     "status": {
+      "t": "Discharged",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "PT-100478",
+     "name": "Chloe Williams",
+     "department": "Paediatrics",
+     "admitted": "22 Nov",
+     "status": {
+      "t": "Under Treatment",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "PT-100477",
+     "name": "Daniel Foster",
+     "department": "Oncology",
+     "admitted": "21 Nov",
+     "status": {
+      "t": "Admitted",
+      "tone": "info"
+     }
+    },
+    {
+     "id": "PT-100476",
+     "name": "Fatima Hussain",
+     "department": "Cardiology",
+     "admitted": "21 Nov",
+     "status": {
+      "t": "Discharged",
+      "tone": "success"
+     }
+    }
+   ]
+  },
+  "doctors": {
+   "title": "Doctors",
+   "subtitle": "Consultants and specialists",
+   "action": "+ Add doctor",
+   "kpis": [
+    {
+     "label": "Total doctors",
+     "value": "248",
+     "bg": "infosoft",
+     "icon": "doctor"
+    },
+    {
+     "label": "On duty now",
+     "value": "86",
+     "bg": "successsoft",
+     "icon": "doctor"
+    },
+    {
+     "label": "On leave",
+     "value": "12",
+     "bg": "warningsoft",
+     "icon": "doctor"
+    },
+    {
+     "label": "New this month",
+     "value": "6",
+     "bg": "tealsoft",
+     "icon": "doctor"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Staff ID",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Doctor",
+     "type": "person"
+    },
+    {
+     "key": "department",
+     "label": "Department",
+     "type": "text"
+    },
+    {
+     "key": "phone",
+     "label": "Extension",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "DR-2001",
+     "name": "Dr. Raj Patel",
+     "department": "Cardiology",
+     "phone": "4101",
+     "status": {
+      "t": "On duty",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "DR-2002",
+     "name": "Dr. Emily Stone",
+     "department": "Neurology",
+     "phone": "4215",
+     "status": {
+      "t": "On duty",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "DR-2003",
+     "name": "Dr. Hannah Moore",
+     "department": "Maternity",
+     "phone": "4320",
+     "status": {
+      "t": "In surgery",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "DR-2004",
+     "name": "Dr. Daniel Reyes",
+     "department": "Orthopaedics",
+     "phone": "4412",
+     "status": {
+      "t": "On leave",
+      "tone": "neutral"
+     }
+    },
+    {
+     "id": "DR-2005",
+     "name": "Dr. Sofia Marin",
+     "department": "Paediatrics",
+     "phone": "4508",
+     "status": {
+      "t": "On duty",
+      "tone": "success"
+     }
+    }
+   ]
+  },
+  "appointments": {
+   "title": "Appointments",
+   "subtitle": "Today's schedule across departments",
+   "action": "+ Book appointment",
+   "kpis": [
+    {
+     "label": "Today",
+     "value": "186",
+     "bg": "neutralsoft",
+     "icon": "calendar"
+    },
+    {
+     "label": "Completed",
+     "value": "74",
+     "bg": "successsoft",
+     "icon": "calendar"
+    },
+    {
+     "label": "Upcoming",
+     "value": "98",
+     "bg": "infosoft",
+     "icon": "calendar"
+    },
+    {
+     "label": "Cancelled",
+     "value": "14",
+     "bg": "dangersoft",
+     "icon": "calendar"
+    }
+   ],
+   "columns": [
+    {
+     "key": "time",
+     "label": "Time",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Patient",
+     "type": "person"
+    },
+    {
+     "key": "doctor",
+     "label": "Doctor",
+     "type": "text"
+    },
+    {
+     "key": "department",
+     "label": "Department",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "time": "09:30",
+     "name": "Olivia Bennett",
+     "doctor": "Dr. Raj Patel",
+     "department": "Cardiology",
+     "status": {
+      "t": "Confirmed",
+      "tone": "info"
+     }
+    },
+    {
+     "time": "10:15",
+     "name": "Sam Okafor",
+     "doctor": "Dr. Emily Stone",
+     "department": "Neurology",
+     "status": {
+      "t": "Confirmed",
+      "tone": "info"
+     }
+    },
+    {
+     "time": "11:00",
+     "name": "Amira Khan",
+     "doctor": "Dr. Hannah Moore",
+     "department": "Maternity",
+     "status": {
+      "t": "Confirmed",
+      "tone": "info"
+     }
+    },
+    {
+     "time": "11:45",
+     "name": "Lucas Evans",
+     "doctor": "Dr. Daniel Reyes",
+     "department": "Orthopaedics",
+     "status": {
+      "t": "Confirmed",
+      "tone": "info"
+     }
+    },
+    {
+     "time": "13:30",
+     "name": "Grace Taylor",
+     "doctor": "Dr. Sofia Marin",
+     "department": "Paediatrics",
+     "status": {
+      "t": "Confirmed",
+      "tone": "info"
+     }
+    }
+   ]
+  },
+  "staff": {
+   "title": "Staff",
+   "subtitle": "Nurses, technicians and support staff",
+   "action": "+ Add staff",
+   "kpis": [
+    {
+     "label": "Total staff",
+     "value": "1,904",
+     "bg": "tealsoft",
+     "icon": "staff"
+    },
+    {
+     "label": "On shift",
+     "value": "612",
+     "bg": "successsoft",
+     "icon": "staff"
+    },
+    {
+     "label": "Nurses",
+     "value": "742",
+     "bg": "infosoft",
+     "icon": "staff"
+    },
+    {
+     "label": "Vacancies",
+     "value": "23",
+     "bg": "warningsoft",
+     "icon": "staff"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Staff ID",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "person"
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "type": "text"
+    },
+    {
+     "key": "shift",
+     "label": "Shift",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "ST-3001",
+     "name": "Maya Collins",
+     "role": "Senior Nurse",
+     "shift": "Day",
+     "status": {
+      "t": "On shift",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "ST-3002",
+     "name": "Ethan Brooks",
+     "role": "Radiographer",
+     "shift": "Day",
+     "status": {
+      "t": "On shift",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "ST-3003",
+     "name": "Isla Mitchell",
+     "role": "Pharmacy Tech",
+     "shift": "Night",
+     "status": {
+      "t": "Off duty",
+      "tone": "neutral"
+     }
+    },
+    {
+     "id": "ST-3004",
+     "name": "Noah Walker",
+     "role": "Porter",
+     "shift": "Night",
+     "status": {
+      "t": "Off duty",
+      "tone": "neutral"
+     }
+    }
+   ]
+  },
+  "beds-wards": {
+   "title": "Beds & Wards",
+   "subtitle": "460 beds across 14 wards",
+   "action": "+ Assign bed",
+   "kpis": [
+    {
+     "label": "Total beds",
+     "value": "460",
+     "bg": "neutralsoft",
+     "icon": "bed"
+    },
+    {
+     "label": "Occupied",
+     "value": "312",
+     "bg": "warningsoft",
+     "icon": "bed"
+    },
+    {
+     "label": "Available",
+     "value": "118",
+     "bg": "successsoft",
+     "icon": "bed"
+    },
+    {
+     "label": "Reserved",
+     "value": "30",
+     "bg": "infosoft",
+     "icon": "bed"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Ward",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text"
+    },
+    {
+     "key": "beds",
+     "label": "Beds",
+     "type": "text"
+    },
+    {
+     "key": "occupied",
+     "label": "Occupied",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "W-01",
+     "name": "Cardiology Ward A",
+     "beds": "36",
+     "occupied": "31",
+     "status": {
+      "t": "Near full",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "W-02",
+     "name": "Maternity Ward",
+     "beds": "40",
+     "occupied": "29",
+     "status": {
+      "t": "Available",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "W-03",
+     "name": "Paediatrics Ward",
+     "beds": "32",
+     "occupied": "20",
+     "status": {
+      "t": "Available",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "W-04",
+     "name": "Ward B (Oxygen low)",
+     "beds": "28",
+     "occupied": "26",
+     "status": {
+      "t": "Alert",
+      "tone": "danger"
+     }
+    }
+   ]
+  },
+  "pharmacy": {
+   "title": "Pharmacy",
+   "subtitle": "Medicine stock and prescriptions",
+   "action": "+ New order",
+   "kpis": [
+    {
+     "label": "Items in stock",
+     "value": "4,820",
+     "bg": "successsoft",
+     "icon": "pill"
+    },
+    {
+     "label": "Low stock",
+     "value": "37",
+     "bg": "warningsoft",
+     "icon": "pill"
+    },
+    {
+     "label": "Prescriptions today",
+     "value": "312",
+     "bg": "infosoft",
+     "icon": "pill"
+    },
+    {
+     "label": "Expiring soon",
+     "value": "9",
+     "bg": "dangersoft",
+     "icon": "pill"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "SKU",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Medicine",
+     "type": "text"
+    },
+    {
+     "key": "stock",
+     "label": "Stock",
+     "type": "text"
+    },
+    {
+     "key": "expiry",
+     "label": "Expiry",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "MD-501",
+     "name": "Paracetamol 500mg",
+     "stock": "2,400",
+     "expiry": "Aug 2027",
+     "status": {
+      "t": "In stock",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "MD-502",
+     "name": "Amoxicillin 250mg",
+     "stock": "180",
+     "expiry": "Mar 2027",
+     "status": {
+      "t": "Low stock",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "MD-503",
+     "name": "Insulin Glargine",
+     "stock": "64",
+     "expiry": "Jan 2027",
+     "status": {
+      "t": "Low stock",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "MD-504",
+     "name": "Salbutamol Inhaler",
+     "stock": "520",
+     "expiry": "Dec 2026",
+     "status": {
+      "t": "Expiring",
+      "tone": "danger"
+     }
+    }
+   ]
+  },
+  "laboratory": {
+   "title": "Laboratory",
+   "subtitle": "Test requests and results",
+   "action": "+ New test",
+   "kpis": [
+    {
+     "label": "Tests today",
+     "value": "428",
+     "bg": "infosoft",
+     "icon": "flask"
+    },
+    {
+     "label": "Awaiting review",
+     "value": "12",
+     "bg": "warningsoft",
+     "icon": "flask"
+    },
+    {
+     "label": "Completed",
+     "value": "390",
+     "bg": "successsoft",
+     "icon": "flask"
+    },
+    {
+     "label": "Urgent",
+     "value": "8",
+     "bg": "dangersoft",
+     "icon": "flask"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Test ID",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Patient",
+     "type": "person"
+    },
+    {
+     "key": "test",
+     "label": "Test",
+     "type": "text"
+    },
+    {
+     "key": "requested",
+     "label": "Requested",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "LB-9001",
+     "name": "Olivia Bennett",
+     "test": "Troponin",
+     "requested": "08:40",
+     "status": {
+      "t": "Awaiting review",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "LB-9002",
+     "name": "Sam Okafor",
+     "test": "Full blood count",
+     "requested": "09:05",
+     "status": {
+      "t": "Completed",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "LB-9003",
+     "name": "Amira Khan",
+     "test": "Glucose tolerance",
+     "requested": "09:30",
+     "status": {
+      "t": "In progress",
+      "tone": "info"
+     }
+    }
+   ]
+  },
+  "billing-payments": {
+   "title": "Billing & Payments",
+   "subtitle": "Invoices and payment status",
+   "action": "+ New invoice",
+   "kpis": [
+    {
+     "label": "Revenue (MTD)",
+     "value": "£4.82M",
+     "bg": "tealsoft",
+     "icon": "cash"
+    },
+    {
+     "label": "Paid",
+     "value": "£4.1M",
+     "bg": "successsoft",
+     "icon": "cash"
+    },
+    {
+     "label": "Pending",
+     "value": "£0.54M",
+     "bg": "warningsoft",
+     "icon": "cash"
+    },
+    {
+     "label": "Overdue",
+     "value": "£0.18M",
+     "bg": "dangersoft",
+     "icon": "cash"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Invoice",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Patient",
+     "type": "person"
+    },
+    {
+     "key": "amount",
+     "label": "Amount",
+     "type": "text"
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "INV-7001",
+     "name": "Olivia Bennett",
+     "amount": "£1,240.00",
+     "date": "24 Nov",
+     "status": {
+      "t": "Pending",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "INV-7002",
+     "name": "Thomas Clarke",
+     "amount": "£860.50",
+     "date": "23 Nov",
+     "status": {
+      "t": "Paid",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "INV-7003",
+     "name": "Chloe Williams",
+     "amount": "£2,015.00",
+     "date": "22 Nov",
+     "status": {
+      "t": "Overdue",
+      "tone": "danger"
+     }
+    }
+   ]
+  },
+  "emergency": {
+   "title": "Emergency",
+   "subtitle": "A&E live triage board",
+   "action": "+ Register arrival",
+   "kpis": [
+    {
+     "label": "Critical",
+     "value": "4",
+     "bg": "dangersoft",
+     "icon": "alert"
+    },
+    {
+     "label": "Urgent",
+     "value": "11",
+     "bg": "warningsoft",
+     "icon": "alert"
+    },
+    {
+     "label": "Stable",
+     "value": "19",
+     "bg": "successsoft",
+     "icon": "alert"
+    },
+    {
+     "label": "Ambulances en route",
+     "value": "3",
+     "bg": "infosoft",
+     "icon": "alert"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Case",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Patient",
+     "type": "person"
+    },
+    {
+     "key": "complaint",
+     "label": "Complaint",
+     "type": "text"
+    },
+    {
+     "key": "arrived",
+     "label": "Arrived",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Triage",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "ER-0412",
+     "name": "Unknown male",
+     "complaint": "Cardiac arrest",
+     "arrived": "10:02",
+     "status": {
+      "t": "Critical",
+      "tone": "danger"
+     }
+    },
+    {
+     "id": "ER-0413",
+     "name": "Hannah Price",
+     "complaint": "Fractured wrist",
+     "arrived": "10:20",
+     "status": {
+      "t": "Urgent",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "ER-0414",
+     "name": "Leo Grant",
+     "complaint": "Minor laceration",
+     "arrived": "10:41",
+     "status": {
+      "t": "Stable",
+      "tone": "success"
+     }
+    }
+   ]
+  },
+  "reports-analytics": {
+   "title": "Reports & Analytics",
+   "subtitle": "Operational and financial reports",
+   "action": "Export report",
+   "kpis": [
+    {
+     "label": "Reports generated",
+     "value": "64",
+     "bg": "infosoft",
+     "icon": "chart"
+    },
+    {
+     "label": "Scheduled",
+     "value": "12",
+     "bg": "tealsoft",
+     "icon": "chart"
+    },
+    {
+     "label": "Avg. stay",
+     "value": "4.2 days",
+     "bg": "neutralsoft",
+     "icon": "chart"
+    },
+    {
+     "label": "Readmission rate",
+     "value": "6.1%",
+     "bg": "warningsoft",
+     "icon": "chart"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Report",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Title",
+     "type": "text"
+    },
+    {
+     "key": "owner",
+     "label": "Owner",
+     "type": "text"
+    },
+    {
+     "key": "period",
+     "label": "Period",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "RP-01",
+     "name": "Monthly admissions",
+     "owner": "Dr. Amelia Hart",
+     "period": "Nov 2026",
+     "status": {
+      "t": "Ready",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "RP-02",
+     "name": "Revenue by department",
+     "owner": "Finance",
+     "period": "Nov 2026",
+     "status": {
+      "t": "Generating",
+      "tone": "info"
+     }
+    },
+    {
+     "id": "RP-03",
+     "name": "Bed utilisation",
+     "owner": "Operations",
+     "period": "Q4 2026",
+     "status": {
+      "t": "Scheduled",
+      "tone": "neutral"
+     }
+    }
+   ]
+  },
+  "notifications": {
+   "title": "Notifications",
+   "subtitle": "Alerts that need attention",
+   "action": "Mark all read",
+   "kpis": [
+    {
+     "label": "Unread",
+     "value": "8",
+     "bg": "dangersoft",
+     "icon": "bell"
+    },
+    {
+     "label": "Critical",
+     "value": "1",
+     "bg": "dangersoft",
+     "icon": "alert"
+    },
+    {
+     "label": "Today",
+     "value": "14",
+     "bg": "infosoft",
+     "icon": "bell"
+    },
+    {
+     "label": "Resolved",
+     "value": "52",
+     "bg": "successsoft",
+     "icon": "bell"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Ref",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Alert",
+     "type": "text"
+    },
+    {
+     "key": "source",
+     "label": "Source",
+     "type": "text"
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Priority",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "NT-01",
+     "name": "Oxygen supply low – Ward B",
+     "source": "Facilities",
+     "time": "12 min ago",
+     "status": {
+      "t": "Critical",
+      "tone": "danger"
+     }
+    },
+    {
+     "id": "NT-02",
+     "name": "A&E nearing capacity",
+     "source": "Emergency",
+     "time": "28 min ago",
+     "status": {
+      "t": "Warning",
+      "tone": "warning"
+     }
+    },
+    {
+     "id": "NT-03",
+     "name": "12 lab results awaiting review",
+     "source": "Laboratory",
+     "time": "1 h ago",
+     "status": {
+      "t": "Info",
+      "tone": "info"
+     }
+    }
+   ]
+  },
+  "roles-permissions": {
+   "title": "Roles & Permissions",
+   "subtitle": "Access control for staff roles",
+   "action": "+ New role",
+   "kpis": [
+    {
+     "label": "Roles",
+     "value": "9",
+     "bg": "tealsoft",
+     "icon": "shield"
+    },
+    {
+     "label": "Users",
+     "value": "1,904",
+     "bg": "infosoft",
+     "icon": "users"
+    },
+    {
+     "label": "Admins",
+     "value": "6",
+     "bg": "warningsoft",
+     "icon": "shield"
+    },
+    {
+     "label": "Pending requests",
+     "value": "3",
+     "bg": "neutralsoft",
+     "icon": "shield"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Role ID",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Role",
+     "type": "text"
+    },
+    {
+     "key": "users",
+     "label": "Users",
+     "type": "text"
+    },
+    {
+     "key": "access",
+     "label": "Access",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "RL-1",
+     "name": "Administrator",
+     "users": "6",
+     "access": "Full access",
+     "status": {
+      "t": "Active",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "RL-2",
+     "name": "Doctor",
+     "users": "248",
+     "access": "Clinical records",
+     "status": {
+      "t": "Active",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "RL-3",
+     "name": "Receptionist",
+     "users": "54",
+     "access": "Registration, appointments",
+     "status": {
+      "t": "Active",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "RL-4",
+     "name": "Auditor",
+     "users": "4",
+     "access": "Read-only",
+     "status": {
+      "t": "Review",
+      "tone": "warning"
+     }
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "subtitle": "Hospital and system configuration",
+   "action": "Save changes",
+   "kpis": [
+    {
+     "label": "Departments",
+     "value": "18",
+     "bg": "tealsoft",
+     "icon": "settings"
+    },
+    {
+     "label": "Integrations",
+     "value": "5",
+     "bg": "infosoft",
+     "icon": "settings"
+    },
+    {
+     "label": "Backups",
+     "value": "Daily",
+     "bg": "successsoft",
+     "icon": "settings"
+    },
+    {
+     "label": "Version",
+     "value": "1.0.0",
+     "bg": "neutralsoft",
+     "icon": "settings"
+    }
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "Key",
+     "type": "id"
+    },
+    {
+     "key": "name",
+     "label": "Setting",
+     "type": "text"
+    },
+    {
+     "key": "value",
+     "label": "Value",
+     "type": "text"
+    },
+    {
+     "key": "updated",
+     "label": "Updated",
+     "type": "text"
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge"
+    }
+   ],
+   "rows": [
+    {
+     "id": "CF-01",
+     "name": "Hospital name",
+     "value": "UELCARE",
+     "updated": "01 Nov",
+     "status": {
+      "t": "Saved",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "CF-02",
+     "name": "Time zone",
+     "value": "Europe/London",
+     "updated": "01 Nov",
+     "status": {
+      "t": "Saved",
+      "tone": "success"
+     }
+    },
+    {
+     "id": "CF-03",
+     "name": "Session timeout",
+     "value": "30 min",
+     "updated": "12 Nov",
+     "status": {
+      "t": "Saved",
+      "tone": "success"
+     }
+    }
+   ]
+  }
+ }
+}
