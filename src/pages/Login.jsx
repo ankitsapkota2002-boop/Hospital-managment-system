@@ -7,11 +7,15 @@ export default function Login({ onLogin }) {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
 
-  const submit = (event) => {
-    event.preventDefault();
+  const openDemo = () => {
     localStorage.setItem("uelcare.authenticated", "true");
     onLogin();
     navigate("/", { replace: true });
+  };
+
+  const submit = (event) => {
+    event.preventDefault();
+    openDemo();
   };
 
   return (
@@ -32,7 +36,7 @@ export default function Login({ onLogin }) {
           <p className="login-kicker">Healthcare · Connected</p>
           <h1>Better connected.<br />Better care.</h1>
           <p className="login-intro">
-            Your patients, people and daily healthcare operations, all in one secure place.
+            Explore patient records and department reports in the UELCARE coursework demo.
           </p>
 
           <div className="login-feature-line" />
@@ -40,8 +44,8 @@ export default function Login({ onLogin }) {
             <div className="login-feature">
               <span className="login-feature-number">01</span>
               <div>
-                <p>Secure, safe, in one place</p>
-                <span>Protected access across every clinical and operational system.</span>
+                <p>Patient records in one place</p>
+                <span>Find, add, update and review records for the coursework.</span>
               </div>
             </div>
             <div className="login-feature">
@@ -74,16 +78,13 @@ export default function Login({ onLogin }) {
       <section className="login-panel">
         <div className="login-panel-top">
           <span>Switch to Mobile</span>
-          <button type="button" onClick={() => navigate("/")} aria-label="Open UELCARE dashboard">
-            Dashboard preview
-          </button>
           <span className="login-status">2 active sessions</span>
         </div>
 
         <form className="login-form" onSubmit={submit}>
           <p className="login-eyebrow">USER PORTAL</p>
           <h2>Welcome back</h2>
-          <p className="login-form-subtitle">Sign in to access UELCARE</p>
+          <p className="login-form-subtitle">Use the coursework demo to open UELCARE.</p>
 
           <label className="login-field">
             <span>Email address</span>
@@ -128,12 +129,8 @@ export default function Login({ onLogin }) {
 
           <button className="login-submit" type="submit">Sign in</button>
 
-          <div className="login-divider"><span>or continue with</span></div>
-
-          <button className="login-sso" type="button">
-            <span className="login-sso-mark">NHS</span>
-            NHS / SSO account
-          </button>
+          <div className="login-divider"><span>or</span></div>
+          <button className="login-sso" type="button" onClick={openDemo}>Open coursework demo</button>
 
           <p className="login-help">
             Need help?<br />

@@ -55,11 +55,11 @@ export default function Dashboard({ dash }) {
       <div className="actions">
         <div className="stack2">
           <p className="greet">Good morning, {dash.user.first}</p>
-          <p className="card-sub s13">Here is what is happening across UELCARE today.</p>
+          <p className="card-sub s13">Sample dashboard. Open Patients or Reports to see the coursework database.</p>
         </div>
         <div className="spacer" />
-        <Button variant="outline" onClick={() => nav("/reports-analytics")}>Export report</Button>
-        <Button variant="accent" onClick={() => nav("/patients")}>+ New admission</Button>
+        <Button variant="outline" onClick={() => nav("/reports-analytics")}>Department reports</Button>
+        <Button variant="accent" onClick={() => nav("/patients/add")}>+ New admission</Button>
       </div>
 
       <div className="kpis">{dash.kpis.map((k) => <KpiCard key={k.label} {...k} />)}</div>
@@ -112,7 +112,7 @@ export default function Dashboard({ dash }) {
 
       <div className="row row-top">
         <Card className="grow gap20">
-          <CardHeader title="Recent patient registrations" sub="Latest records from PatientData" link="View all patients" onLink={() => nav("/patients")} />
+          <CardHeader title="Sample patient registrations" link="Open live patient directory" onLink={() => nav("/patients")} />
           <div className="table">
             <div className="thead"><span className="c100">PATIENT ID</span><span className="c190">PATIENT</span><span className="c130">DEPARTMENT</span><span className="c80">ADMITTED</span><span>STATUS</span></div>
             {dash.registrations.map(([id, name, dept, date, status, tone]) => (

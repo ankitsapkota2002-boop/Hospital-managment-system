@@ -5,6 +5,8 @@ import Topbar from "./components/Topbar.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import ModulePage from "./pages/ModulePage.jsx";
 import Login from "./pages/Login.jsx";
+import Patients from "./pages/Patients.jsx";
+import Reports from "./pages/Reports.jsx";
 import { getDashboard } from "./api.js";
 import bundled from "./data/hms.json";
 
@@ -32,7 +34,10 @@ export default function App() {
       <main className="main">
         <Routes>
           <Route path="/" element={<Page title="Dashboard" sub={`Hospital overview · ${dash.date}`} dash={dash}><Dashboard dash={dash} /></Page>} />
+          <Route path="/patients/:mode?" element={<Patients user={dash.user} />} />
+          <Route path="/reports-analytics/:mode?" element={<Reports user={dash.user} />} />
           <Route path="/:key" element={<ModulePage dash={dash} query={query} onQuery={setQuery} />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
     </div>
