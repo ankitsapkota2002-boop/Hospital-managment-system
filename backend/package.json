@@ -1,0 +1,18 @@
+{
+  "name": "uelcare-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "import:patients": "node --env-file-if-exists=.env scripts/import-patients.js",
+    "verify:backend": "node --env-file-if-exists=.env scripts/verify-backend.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.0"
+  }
+}

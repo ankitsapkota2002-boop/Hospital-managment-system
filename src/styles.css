@@ -483,3 +483,121 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
   .login-form{width:calc(100% - 48px)}
   .login-footer{left:24px;right:24px}
 }
+
+/* Coursework patient and department screens */
+.workflow-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.workflow-tabs a {
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.workflow-tabs a[aria-current="page"] {
+  border-color: var(--teal);
+  background: var(--tealsoft);
+  color: var(--navy);
+}
+.workflow-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+.workflow-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+.workflow-controls .workflow-field {
+  min-width: 170px;
+}
+.workflow-field input, .workflow-field select {
+  width: 100%;
+  min-width: 0;
+  background: white;
+}
+.workflow-field input[readonly] {
+  background: var(--bg);
+}
+.workflow-paging {
+  align-items: center;
+  font-size: 14px;
+}
+.workflow .btn:disabled {
+  opacity: .55;
+  cursor: default;
+}
+.workflow .btn-danger {
+  background: var(--dangerdark);
+  color: white;
+}
+.workflow-table-wrap {
+  overflow: auto;
+}
+.workflow-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+.workflow-table th, .workflow-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.workflow-table thead {
+  background: var(--bg);
+  white-space: nowrap;
+}
+.workflow-table td {
+  min-width: 65px;
+}
+.workflow-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.workflow-feedback, .workflow-review, .workflow-result {
+  border-radius: 8px;
+  padding: 12px;
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.workflow-review {
+  display: grid;
+  gap: 12px;
+  background: var(--warningsoft);
+}
+.workflow-error {
+  background: var(--dangersoft);
+  color: var(--dangerdark);
+}
+.workflow-success {
+  background: var(--successsoft);
+  color: var(--successdark);
+}
+@media (max-width: 1020px) {
+  .workflow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .workflow-grid { grid-template-columns: minmax(0, 1fr); }
+  .workflow { padding: 16px; }
+  .workflow .card { padding: 16px; }
+  .workflow .card-title { white-space: normal; }
+}
